@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fun Newsletter</title>
+  <script>
+  tailwind.config = {
+    darkMode: 'class'
+  }
+  </script>
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="
+min-h-screen flex items-center justify-center p-4 transition duration-500
+bg-gradient-to-br from-pink-200 via-purple-200 to-indigo-200
+dark:bg-gradient-to-br dark:from-gray-900 dark:via-gray-800 dark:to-gray-900
+">  <div class="floating-emoji top-10 left-5">🎈</div>
+  <div class="floating-emoji bottom-20 right-10 delay-1">✨</div>
+  <div class="floating-emoji top-1/2 left-2 delay-2">💌</div>
+
+  <!-- Dark Mode Toggle -->
+  <button id="darkToggle"
+    class="absolute top-5 right-5 bg-white/40 dark:bg-gray-700/40 backdrop-blur-md px-4 py-2 rounded-full text-sm font-semibold shadow-lg">
+    🌙 Dark
+  </button>
+
+  <!-- Glass Card -->
+  <div class="w-full max-w-sm p-6 rounded-3xl 
+    backdrop-blur-xl 
+    bg-white/40 dark:bg-gray-800/40 
+    border border-white/50 dark:border-gray-600 
+    shadow-2xl text-center transition duration-500">
+
+    <h2 class="text-2xl font-extrabold text-pink-600 dark:text-purple-300 mb-2">
+      🎉 Join the Party!
+    </h2>
+
+    <p class="text-gray-700 dark:text-gray-300 mb-6 text-sm">
+      Get surprises, goodies & fun updates 💖
+    </p>
+
+    <form id="newsletterForm" class="space-y-4">
+
+      <input 
+        type="email"
+        id="email"
+        placeholder="Your magical email ✨"
+        required
+        autocomplete="email"
+        class="w-full px-4 py-3 rounded-2xl bg-white/60 dark:bg-gray-700/50 
+        border border-purple-300 dark:border-purple-500 
+        focus:ring-2 focus:ring-pink-400 focus:outline-none transition"
+      >
+
+      <button
+        type="submit"
+        class="w-full bg-gradient-to-r from-pink-500 to-purple-500 
+        text-white font-bold py-3 rounded-2xl shadow-lg 
+        hover:scale-105 active:scale-95 transition duration-200">
+        🚀 Subscribe
+      </button>
+
+      <p id="successMessage" class="hidden text-green-600 dark:text-green-400 font-semibold mt-2">
+        🎊 You're officially awesome!
+      </p>
+
+    </form>
+  </div>
+
+  <!-- Sound -->
+  <audio id="successSound" preload="auto">
+    <source src="https://assets.mixkit.co/active_storage/sfx/1435/1435-preview.mp3" type="audio/mpeg">
+  </audio>
+
+  <!-- JS -->
+  <script src="xxcie.js"></script>
+
+</body>
+</html>
